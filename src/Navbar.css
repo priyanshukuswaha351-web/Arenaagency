@@ -1,0 +1,46 @@
+.navbar {
+  background: #101317;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+}
+
+.navbar-logo span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+.navbar-links li a:hover {
+  color: #30e3ca;
+}
+
+.navbar-whatsapp {
+  padding: 8px 16px;
+  background: #30e3ca;
+  color: #101317;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.navbar-whatsapp:hover {
+  background: #25d366;
+  color: #fff;
+}
